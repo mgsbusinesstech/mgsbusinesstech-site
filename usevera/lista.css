@@ -1,0 +1,40 @@
+/* A LISTA DE ESPERA (o D38; o 1n216): o bloco da página da Vera e as páginas de confirmar e de sair. Usa as variáveis do vera.css. */
+/* o bloco da lista de espera (o D38) */
+.vlista{padding:44px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.vlista .vselo{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 Inter,sans-serif;color:var(--acTx);background:var(--acSoft);padding:10px 14px;border-radius:999px}
+.vlista h2{font:700 clamp(26px,3vw,34px)/1.18 Inter,sans-serif;letter-spacing:-.022em;margin:16px 0 0;color:var(--t1)}
+.vlista .vl-p{font:400 17px/1.55 Inter,sans-serif;color:var(--t2);margin:12px 0 0}
+.vform{background:var(--sfG);box-shadow:var(--vidro);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.vform label{display:flex;flex-direction:column;gap:6px;font:600 15px/1.3 Inter,sans-serif;color:var(--t1)}
+.vform label small{font-weight:400;color:var(--t2)}
+.vform input{height:52px;border-radius:14px;border:1px solid rgba(30,30,60,.18);background:#fff;padding:0 16px;font:400 17px/1 Inter,sans-serif;color:var(--t1);outline:none;width:100%}
+.vform input:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(15,118,110,.18)}
+.vform input.ruim{border-color:var(--ven);box-shadow:0 0 0 3px rgba(196,75,10,.14)}
+.vform .vmsg{display:flex;gap:8px;align-items:flex-start;font:500 15px/1.4 Inter,sans-serif;color:#7A3306}
+.vform .vmsg svg{flex:none;margin-top:1px}
+.vform .vbtn{justify-content:center;width:100%;border:0;cursor:pointer}
+.vform .vbtn[disabled]{opacity:.75;cursor:default}
+.vform .vlinha{font:400 14.5px/1.5 Inter,sans-serif;color:var(--t2);margin:0}
+.vform .vlinha a{color:var(--acTx);font-weight:600}
+.vform .arm{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.vok{display:flex;flex-direction:column;gap:10px}
+.vok .vqd{width:52px;height:52px;border-radius:16px;background:var(--acSoft);color:var(--acTx);display:flex;align-items:center;justify-content:center}
+.vok b{font:700 22px/1.25 Inter,sans-serif;color:var(--t1)}
+.vok p{font:400 16px/1.5 Inter,sans-serif;color:var(--t2);margin:0}
+.vok p strong{color:var(--t1);font-weight:600;overflow-wrap:anywhere}
+.vok .vacoes2{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.vok .vbtn{width:auto}
+@media (max-width:860px){.vlista{grid-template-columns:1fr;gap:22px;padding:30px 24px}}
+@media (max-width:620px){.vlista{padding:26px 18px}.vform{padding:18px}}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;animation:gira .8s linear infinite}@keyframes gira{to{transform:rotate(360deg)}}
+.vform .vmsg.rede{color:#7A3306}
+.vok .vqd .spin{border-color:rgba(15,118,110,.25);border-top-color:#0F766E}
+.nowrap{white-space:nowrap}
+/* as páginas de confirmar e de sair */
+.pg{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.pgc{position:relative;isolation:isolate;max-width:520px;width:100%;padding:34px 28px;border-radius:28px;overflow:hidden;background:var(--bg);box-shadow:var(--vidro)}
+.pgc .vok b{font-size:24px}
+.pgm{font:600 14px/1 Inter,sans-serif;color:var(--t2);margin:0 0 18px;display:block;text-decoration:none}
+.pgc .vok .vqd.am{background:#FBEBD0;color:#9A5B00}
+.pgc .vok .vqd.gr{background:#E9E8E4;color:#3A3A38}
+@media (max-width:620px){.pgc{padding:26px 20px}}

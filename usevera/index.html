@@ -17,6 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23002FA7'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-size='34' font-weight='700' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="/usevera/vera.css">
+<link rel="stylesheet" href="/usevera/lista.css">
 </head>
 <body>
 
@@ -52,14 +53,29 @@
           <p class="vsub">Do primeiro café ao fechamento do caixa. A Vera lê os boletos, confere antes de você pagar, lembra do que vence e organiza o caixa, a agenda, os remédios e as anotações, por texto ou voz. Para o seu negócio e para a sua casa.</p>
           <span class="vstatus"><i aria-hidden="true"></i>Em fase de testes · ainda não está nas lojas</span>
           <div class="vacoes">
-            <a class="vbtn pri" href="#funcoes">Ver o que a Vera faz</a>
-            <a class="vbtn vid" href="/usevera/suporte/">Falar com o suporte</a>
+            <a class="vbtn pri" href="#lista">Quero o aviso do lançamento</a>
+            <a class="vbtn vid" href="#funcoes">Ver o que a Vera faz</a>
           </div>
         </div>
         <div class="deckW">
           <div class="deck" id="deck" aria-roledescription="exemplos" aria-label="Exemplos do que a Vera faz"></div>
           <div class="pontos"><div class="dots" id="dots" aria-hidden="true"></div><button class="pausa" id="pausa" type="button" aria-label="Pausar os exemplos"></button></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ A LISTA DE ESPERA (o D38) ============ -->
+  <section id="lista">
+    <div class="wrap">
+      <div class="vera vlista rv">
+        <div class="ceu" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
+        <div>
+          <span class="vselo">Vagas de fundador</span>
+          <h2>Seja avisado antes de todo mundo.</h2>
+          <p class="vl-p">A Vera ainda não está nas lojas. Deixe o seu e-mail e avisamos no dia em que ela chegar, antes de abrir para todo mundo.</p>
+        </div>
+        <div class="vform" id="vform"></div>
       </div>
     </div>
   </section>
@@ -240,5 +256,7 @@
 </footer>
 
 <script src="/usevera/vera.js" defer></script>
+<script src="/lista/aLista.js" defer></script>
+<script src="/usevera/lista.js" defer></script>
 </body>
 </html>
